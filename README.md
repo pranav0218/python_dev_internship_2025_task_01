@@ -36,4 +36,4 @@ Assignment 3
 <br>
 7.Calculate the  average
 <br>
-
+8.Used max function to get maximum no.
